@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    ;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+/* section header */
+
+.section-header {
+    height: 30%;
+    background-color: rgb(11, 3, 57);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    padding: 1rem;
+    text-transform: uppercase;
+}
+
+/* about section */
+
+.section-about {
+    height: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 1rem;
+
+}
+
+.about {
+    background-color: azure;
+    width: 70%;
+    height: 100%;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+
+}
+
+p {
+    text-align: center;
+}
+
+/* Education Section */
+
+.section-education {
+    height: 35%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 1rem;
+
+}
+
+.education {
+    background-color: aqua;
+    height: 100%;
+    width: 70%;
+
+}
+
+.education-bottom {
+    width: 500px;
+    height: 50px;
+    background-color: white;
+    color: black;
+    border-radius: 2px;
+    margin: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* section skills */
+.section-skills{
+      width: 100%;
+      height: 50%;
+}
+.skills{
+    background-color: rgb(213, 213, 147);
+}
+
+/* Projects*/
+
+.section-project{
+
+}
+.contact{
+    background-color: rgb(152, 205, 152);
+}
+
+footer{
+    height: 80px;
+    width: 100%;
+    background-color: rgb(42, 9, 9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
